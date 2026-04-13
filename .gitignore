@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+env/
+
+# Data and models (Avoid uploading raw data and large models)
+data/synthetic_energy_data.csv
+models/random_forest_model.joblib
+
+# User-specific settings
+.vscode/
+.idea/
